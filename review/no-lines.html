@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>АРПЕЛ - 3 варианта дизайна без оранжевых полосок</title>
+<link rel="stylesheet" href="../assets/fonts.css">
+<style>
+  :root{--ground:#101315;--panel:#171B1F;--steel:#E9EDF0;--muted:#ABB3BA;--dim:#7E8891;--amber:#FF8A00;--line:#282F35}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--ground);color:var(--steel);font:400 16px/1.5 "Onest",system-ui,sans-serif;padding:28px 16px 64px}
+  .wrap{max-width:1040px;margin:0 auto}
+  h1{margin:0 0 10px;font-size:clamp(24px,4vw,38px);line-height:1.15}
+  .lead{color:var(--muted);margin:0 0 28px;max-width:68ch}
+  .card{background:var(--panel);border:1px solid var(--line);padding:26px 24px;margin-bottom:22px}
+  .card-head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:8px 16px;padding-bottom:16px;margin-bottom:22px;border-bottom:1px solid var(--line)}
+  .card-head b{font-size:18px;color:var(--amber)}
+  .card-head span{font-size:13.5px;color:var(--dim)}
+  .demo{background:linear-gradient(120deg,#101315 40%,#191d22 100%);border:1px solid #22282e;padding:28px 24px;display:grid;gap:28px}
+  .mark{display:flex;align-items:flex-end;gap:.19em;font-size:21px;line-height:1;color:var(--steel)}
+  .mark svg{display:block;height:.72em;width:auto;flex:none}
+  .logo-box{display:inline-flex;flex-direction:column;gap:7px;width:fit-content}
+  .sec-title{font-size:clamp(26px,4.5vw,44px);font-weight:700;line-height:1.08;letter-spacing:-.02em;margin:12px 0 0}
+  .hot{color:var(--amber)}
+  .why{margin:16px 0 0;font-size:14.5px;color:var(--muted);max-width:66ch}
+
+  /* БЫЛО (с тонкими полосками) */
+  .old-slogan{font-size:8.5px;letter-spacing:.24em;text-transform:uppercase;color:var(--muted);display:flex;align-items:center;gap:8px;white-space:nowrap}
+  .old-slogan::before,.old-slogan::after{content:"";height:1px;width:14px;background:var(--amber)}
+  .old-eyebrow{display:flex;align-items:center;gap:10px;font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:var(--muted);font-weight:500}
+  .old-eyebrow::before{content:"";width:22px;height:1px;background:var(--amber)}
+
+  /* ВАРИАНТ 1: Светящаяся точка-индикатор (Industrial LED Dot) */
+  .v1-slogan{font-size:8.5px;letter-spacing:.34em;text-transform:uppercase;color:var(--dim);white-space:nowrap}
+  .v1-eyebrow{display:inline-flex;align-items:center;gap:10px;font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:var(--muted);font-weight:500}
+  .v1-eyebrow::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--amber);box-shadow:0 0 10px rgba(255,138,0,.85);flex:none}
+
+  /* ВАРИАНТ 2: Инженерная плашка-тег (Minimal Tech Badge) */
+  .v2-slogan{font-size:8.5px;letter-spacing:.34em;text-transform:uppercase;color:var(--muted);white-space:nowrap;opacity:.75}
+  .v2-eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:11.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--steel);font-weight:500;padding:7px 12px;border:1px solid #2d353c;background:rgba(255,255,255,.03);border-radius:2px;width:fit-content}
+  .v2-eyebrow b{color:var(--amber);font-weight:600}
+
+  /* ВАРИАНТ 3: Чистая швейцарская типографика (без значков вообще) */
+  .v3-slogan{font-size:8.5px;letter-spacing:.34em;text-transform:uppercase;color:var(--dim);white-space:nowrap}
+  .v3-eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:var(--muted);font-weight:500}
+  .v3-eyebrow b{color:var(--amber);font-weight:600}
+  .v3-eyebrow i{font-style:normal;color:#4a545e}
+
+  .back{display:inline-block;margin-top:8px;color:var(--amber);text-decoration:none;font-weight:500}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>3 дизайнерских варианта без оранжевых полосок</h1>
+  <p class="lead">Сравни вживую на реальном шрифте и фоне АРПЕЛ. Все 3 варианта убирают тонкие оранжевые палочки и под логотипом, и перед подзаголовками секций.</p>
+
+  <!-- КАК БЫЛО -->
+  <div class="card" style="opacity:.75">
+    <div class="card-head"><b>Как сейчас (с полосками)</b><span>то, что убираем</span></div>
+    <div class="demo">
+      <div class="logo-box">
+        <span class="mark">
+          <svg viewBox="0 0 118 100"><path d="M0 100 L47 0 L71 0 L118 100 L93 100 L59 28 L25 100 Z" fill="currentColor"/><path d="M44 100 L59 66 L74 100 Z" fill="#FF8A00"/></svg>
+          <svg viewBox="0 0 118 100"><path d="M0 0 H85 A33 33 0 0 1 85 66 H25 V100 H0 Z M25 25 H85 A8 8 0 0 1 85 41 H25 Z" fill="currentColor" fill-rule="evenodd"/></svg>
+          <svg viewBox="0 0 118 100"><path d="M0 0 H118 V100 H93 V25 H25 V100 H0 Z" fill="currentColor"/></svg>
+          <svg viewBox="0 0 118 100"><rect fill="#FF8A00" height="25" width="118" y="0"/><rect fill="#FF8A00" height="25" width="118" y="37.5"/><rect fill="#FF8A00" height="25" width="118" y="75"/></svg>
+          <svg viewBox="0 0 118 100"><path d="M0 100 L47 0 L71 0 L118 100 L93 100 L59 28 L25 100 Z" fill="currentColor"/></svg>
+        </span>
+        <span class="old-slogan">Модульные решения</span>
+      </div>
+      <div>
+        <div class="old-eyebrow">АРПЕЛ / сопутствующая услуга</div>
+        <div class="sec-title">Монтаж отопления <span class="hot">под ключ</span></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ВАРИАНТ 1 -->
+  <div class="card">
+    <div class="card-head"><b>Вариант 1 - Светящаяся точка-индикатор (рекомендую)</b><span>как индикатор работающего оборудования</span></div>
+    <div class="demo">
+      <div class="logo-box">
+        <span class="mark">
+          <svg viewBox="0 0 118 100"><path d="M0 100 L47 0 L71 0 L118 100 L93 100 L59 28 L25 100 Z" fill="currentColor"/><path d="M44 100 L59 66 L74 100 Z" fill="#FF8A00"/></svg>
+          <svg viewBox="0 0 118 100"><path d="M0 0 H85 A33 33 0 0 1 85 66 H25 V100 H0 Z M25 25 H85 A8 8 0 0 1 85 41 H25 Z" fill="currentColor" fill-rule="evenodd"/></svg>
+          <svg viewBox="0 0 118 100"><path d="M0 0 H118 V100 H93 V25 H25 V100 H0 Z" fill="currentColor"/></svg>
+          <svg viewBox="0 0 118 100"><rect fill="#FF8A00" height="25" width="118" y="0"/><rect fill="#FF8A00" height="25" width="118" y="37.5"/><rect fill="#FF8A00" height="25" width="118" y="75"/></svg>
+          <svg viewBox="0 0 118 100"><path d="M0 100 L47 0 L71 0 L118 100 L93 100 L59 28 L25 100 Z" fill="currentColor"/></svg>
+        </span>
+        <span class="v1-slogan">Модульные решения</span>
+      </div>
+      <div>
+        <div class="v1-eyebrow">АРПЕЛ / сопутствующая услуга</div>
+        <div class="sec-title">Монтаж отопления <span class="hot">под ключ</span></div>
+      </div>
+    </div>
+    <p class="why">Почему круто: оранжевая точка-индикатор уже используется в фактах на первом экране - всё собирается в единый технологичный стиль «панели приборов». Под логотипом - просто чистая подпись без палочек.</p>
+  </div>
+
+  <!-- ВАРИАНТ 2 -->
+  <div class="card">
+    <div class="card-head"><b>Вариант 2 - Инженерная плашка-тег</b><span>современный B2B-стиль, чёткая структура</span></div>
+    <div class="demo">
+      <div class="logo-box">
+        <span class="mark">
+          <svg viewBox="0 0 118 100"><path d="M0 100 L47 0 L71 0 L118 100 L93 100 L59 28 L25 100 Z" fill="currentColor"/><path d="M44 100 L59 66 L74 100 Z" fill="#FF8A00"/></svg>
+          <svg viewBox="0 0 118 100"><path d="M0 0 H85 A33 33 0 0 1 85 66 H25 V100 H0 Z M25 25 H85 A8 8 0 0 1 85 41 H25 Z" fill="currentColor" fill-rule="evenodd"/></svg>
+          <svg viewBox="0 0 118 100"><path d="M0 0 H118 V100 H93 V25 H25 V100 H0 Z" fill="currentColor"/></svg>
+          <svg viewBox="0 0 118 100"><rect fill="#FF8A00" height="25" width="118" y="0"/><rect fill="#FF8A00" height="25" width="118" y="37.5"/><rect fill="#FF8A00" height="25" width="118" y="75"/></svg>
+          <svg viewBox="0 0 118 100"><path d="M0 100 L47 0 L71 0 L118 100 L93 100 L59 28 L25 100 Z" fill="currentColor"/></svg>
+        </span>
+        <span class="v2-slogan">Модульные решения</span>
+      </div>
+      <div>
+        <div class="v2-eyebrow"><b>01</b> <span>/</span> Сопутствующая услуга</div>
+        <div class="sec-title">Монтаж отопления <span class="hot">под ключ</span></div>
+      </div>
+    </div>
+    <p class="why">Почему круто: тонкая графитовая плашка сразу собирает взгляд и отделяет надпись от фото на фоне - текст читается ещё чётче, никаких полосок нет.</p>
+  </div>
+
+  <!-- ВАРИАНТ 3 -->
+  <div class="card">
+    <div class="card-head"><b>Вариант 3 - Чистая швейцарская типографика</b><span>максимальный минимализм, ноль лишнего декора</span></div>
+    <div class="demo">
+      <div class="logo-box">
+        <span class="mark">
+          <svg viewBox="0 0 118 100"><path d="M0 100 L47 0 L71 0 L118 100 L93 100 L59 28 L25 100 Z" fill="currentColor"/><path d="M44 100 L59 66 L74 100 Z" fill="#FF8A00"/></svg>
+          <svg viewBox="0 0 118 100"><path d="M0 0 H85 A33 33 0 0 1 85 66 H25 V100 H0 Z M25 25 H85 A8 8 0 0 1 85 41 H25 Z" fill="currentColor" fill-rule="evenodd"/></svg>
+          <svg viewBox="0 0 118 100"><path d="M0 0 H118 V100 H93 V25 H25 V100 H0 Z" fill="currentColor"/></svg>
+          <svg viewBox="0 0 118 100"><rect fill="#FF8A00" height="25" width="118" y="0"/><rect fill="#FF8A00" height="25" width="118" y="37.5"/><rect fill="#FF8A00" height="25" width="118" y="75"/></svg>
+          <svg viewBox="0 0 118 100"><path d="M0 100 L47 0 L71 0 L118 100 L93 100 L59 28 L25 100 Z" fill="currentColor"/></svg>
+        </span>
+        <span class="v3-slogan">Модульные решения</span>
+      </div>
+      <div>
+        <div class="v3-eyebrow"><b>АРПЕЛ</b> <i>/</i> Сопутствующая услуга</div>
+        <div class="sec-title">Монтаж отопления <span class="hot">под ключ</span></div>
+      </div>
+    </div>
+    <p class="why">Почему круто: вообще никаких линий, рамок и иконок - только чистый контраст оранжевого акцента и серого текста. Выглядит максимально строго и «дорого».</p>
+  </div>
+
+  <a class="back" href="../heating/">← Открыть обновлённую страницу /heating/ с новыми Volcano VR3</a>
+</div>
+</body>
+</html>
