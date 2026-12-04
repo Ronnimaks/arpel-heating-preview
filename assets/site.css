@@ -24,8 +24,8 @@ a{color:inherit}
 h1,h2,h3{margin:0;font-weight:700;line-height:1.08;letter-spacing:-.02em;text-wrap:balance}
 p{margin:0}
 .wrap{width:100%;max-width:1280px;margin:0 auto;padding:0 var(--gutter)}
-.eyebrow{display:flex;align-items:center;gap:10px;font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:var(--muted);font-weight:500}
-.eyebrow::before{content:"";width:22px;height:1px;background:var(--amber);flex:none}
+.eyebrow{display:flex;align-items:center;gap:10px;font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:var(--muted);font-weight:500}
+.eyebrow::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--amber);box-shadow:0 0 10px rgba(255,138,0,.85);flex:none}
 .hot{color:var(--amber)}
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 :focus-visible{outline:2px solid var(--amber);outline-offset:3px}
@@ -34,8 +34,7 @@ p{margin:0}
 .logo{display:inline-flex;flex-direction:column;gap:7px;text-decoration:none;color:var(--steel)}
 .logo .mark{display:flex;align-items:flex-end;gap:.19em;font-size:21px;line-height:1}
 .logo .mark svg{display:block;height:.72em;width:auto;flex:none}
-.logo .slogan{font-size:8.5px;letter-spacing:.24em;text-transform:uppercase;color:var(--muted);display:flex;align-items:center;gap:8px;white-space:nowrap}
-.logo .slogan::before,.logo .slogan::after{content:"";height:1px;width:14px;background:var(--amber)}
+.logo .slogan{font-size:8.5px;letter-spacing:.34em;text-transform:uppercase;color:var(--dim);display:block;white-space:nowrap}
 
 /* ================= ШАПКА ================= */
 .nav{position:fixed;inset:0 0 auto;z-index:50;transition:background .35s ease,border-color .35s ease,backdrop-filter .35s ease;border-bottom:1px solid transparent}
@@ -226,7 +225,7 @@ form .btn{width:100%;margin-top:4px}
 @media(min-width:760px){.points{grid-template-columns:1fr 1fr}}
 .point{padding:24px 22px;border:1px solid var(--line);background:var(--panel)}
 .point b{display:block;font-size:19px;font-weight:600}
-.point b::before{content:"";display:block;width:26px;height:2px;background:var(--amber);margin-bottom:16px}
+.point b::before{content:"";display:block;width:7px;height:7px;border-radius:50%;background:var(--amber);box-shadow:0 0 10px rgba(255,138,0,.85);margin-bottom:14px}
 .point span{display:block;margin-top:8px;color:var(--muted);font-size:15px}
 .models{display:grid;gap:10px}
 @media(min-width:760px){.models{grid-template-columns:repeat(5,1fr)}}
